@@ -9,6 +9,9 @@
 * [react-flip-toolkit](https://github.com/aholachek/react-flip-toolkit)
 * [Atomic Design](https://bradfrost.com/blog/post/atomic-web-design/)
 
+## Commits and Pull Requests
+Please use `$ npm run commit` to commit your changes. This will use [commitizen](https://github.com/commitizen/cz-cli) to properly format your commit messaging. Templates are provided for pull requests, as well.
+
 ## Component Organization
 
 > Component organization can be a little nebulous, but here are some guidelines to help you get started.
