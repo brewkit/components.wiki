@@ -1,6 +1,6 @@
 The project's ESLint configuration should enforce most code style rules, but there are some outliers that it won't flag that we will enforce in the PR process. These rules are outlined below.
 
-## Double breaks after imports or import groups and before exports.
+## Double breaks after imports or import groups and before exports
 
 ✅Good
 ```js
