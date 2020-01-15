@@ -65,8 +65,8 @@ function Button(props: Props): ReactElement ) {
 function Widget({
     children,
     className,
+    hasError,
     isDisabled,
-    isRequired,
     ...otherProps
 }: Props): ReactElement ) {
     // ...some component stuff
@@ -79,7 +79,7 @@ function Widget({
     children,
     className,
     disabled,
-    required,
+    error,
     ...otherProps
 }: Props): ReactElement ) {
     // ...some component stuff
