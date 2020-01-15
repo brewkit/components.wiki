@@ -51,3 +51,35 @@ function Button(props: Props): ReactElement ) {
     // ...some component stuff
 }
 ```
+
+
+## Naming Attributes
+
+- Attributes should be treated as overrides (only included when overriding default behavior) and should default to `falsey` (typically by being `undefined`).
+- Boolean attributes should be written in camel case, and should start with an active verb, like `is` or `has`.
+  - This includes ones that are equivalent to HTML attributes (ex: `required` should be written as `isRequired`).
+
+
+✅Good
+```js
+function Widget({
+    children,
+    className,
+    isRequired,
+    ...otherProps
+}: Props): ReactElement ) {
+    // ...some component stuff
+}
+```
+
+🚫Bad
+```js
+function Widget({
+    children,
+    className,
+    required,
+    ...otherProps
+}: Props): ReactElement ) {
+    // ...some component stuff
+}
+```
